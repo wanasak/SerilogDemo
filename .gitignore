@@ -1,0 +1,107 @@
+# Build results
+bin/
+obj/
+out/
+[Bb]uild/
+[Ll]og/
+[Ll]ogs/
+
+# User-specific files
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.userprefs
+
+# Visual Studio
+.vs/
+.vscode/
+
+# Rider
+.idea/
+
+# ASP.NET Scaffolding
+ScaffoldingReadMe.txt
+
+# NuGet
+*.nupkg
+*.snupkg
+*.nuspec
+**/packages/*
+!**/packages/build/
+*.nuget.props
+*.nuget.targets
+
+# Backup & reports
+*.bak
+*.log
+*.tlog
+*.cache
+*.tmp
+*.temp
+*.svclog
+*.pidb
+
+# Test results
+TestResult*/
+[Bb]uild[Ll]og.*
+*.VisualState.xml
+*.coverage
+*.coveragexml
+
+# Tye
+.tye/
+
+# Docker
+**/Dockerfile
+**/docker-compose.yml
+**/docker-compose.*.yml
+docker-compose.override.yml
+.env
+.env.*
+
+# Publish
+publish/
+dist/
+node_modules/
+
+# Entity Framework
+Migrations/obj/
+*.dbmdl
+
+# Mac & Windows junk
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# JetBrains Rider
+.idea/
+
+# ReSharper
+_ReSharper*/
+*.DotSettings.user
+
+# Rider and VS Code specific
+.idea/
+.vscode/
+*.code-workspace
+
+# Secrets
+appsettings.*.json
+!appsettings.json
+secrets.json
+
+# Certificates
+*.pfx
+*.p12
+*.cer
+*.key
+
+# Logs and temp
+logs/
+temp/
+*.log
+
+# Others
+wwwroot/lib/
